@@ -50,7 +50,6 @@ The main Java files used in this project are:
 - **BSTNode.java** - Defines the structure of each tree node.
 - **BinarySearchTree.java** - Contains the implementation of the Binary Search Tree operations.
 - **BinarySearchTreeTest.java** - Contains the test cases used to verify the BST implementation, including the complexity audit.
-- **LabTestRunner.java** - Test runner provided for the laboratory, if included in the project.
 - **AGENT_LOG.md** - Records the development process and interactions with the coding agent.
 - **README.md** - Provides an overview, instructions, and test and audit results.
 
