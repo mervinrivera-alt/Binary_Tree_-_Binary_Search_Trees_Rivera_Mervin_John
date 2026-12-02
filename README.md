@@ -15,7 +15,8 @@
   - [Comparison Results](#comparison-results)
   - [Explanation](#explanation)
 - [7. Limitations](#7-limitations)
-- [8. Conclusion](#8-conclusion)
+- [8. Reflection Questions](#8-reflection-questions)
+- [9. Conclusion](#9-conclusion)
 
 ---
 
@@ -126,7 +127,17 @@ This project uses an ordinary Binary Search Tree that does not automatically bal
 
 When keys are inserted in sorted or nearly sorted order, the tree can become chain-shaped. This increases its height and can cause operations such as searching, insertion, and deletion to take O(n) time in the worst case.
 
-## 8. Conclusion
+## 8. Reflection Questions
+
+### 1. Which deletion case required the most careful pointer repair?
+
+Deleting a node with two children required the most careful pointer repair. In this case, the node cannot simply be removed because doing so would disconnect its subtrees. The implementation uses the in-order successor, which is the smallest node in the right subtree, to replace the deleted node. Its original position must also be repaired correctly. In our example, deleting the root node 40 uses 55 as its successor, and the successor's right child, 60, must be reconnected to preserve the BST structure.
+
+### 2. What evidence showed the sorted-input tree was linear-height?
+
+The sorted-input tree had seven nodes and a height of 6, while the balanced tree with the same number of nodes had a height of 2. The lookup path for key 70 in the sorted tree also passed through all seven nodes: 10 → 20 → 30 → 40 → 50 → 60 → 70. This demonstrates that the sorted-input tree became chain-shaped, with a height of n - 1, resulting in O(n) worst-case search time.
+
+## 9. Conclusion
 
 This project demonstrates the implementation and functionality of a generic Binary Search Tree in Java. Through testing and the complexity audit, it shows how insertion, searching, range searching, deletion, and traversal work while maintaining the BST ordering property.
 
